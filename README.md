@@ -31,4 +31,4 @@ An end-to-end e-commerce data analytics project focused on analysing Myntra sale
 To transform raw e-commerce data into meaningful business insights and support data-driven decision-making through analytics and visualisation.
 
 ## Author
-Data Analytics Portfolio Project
+Shallet Prethisha .P
